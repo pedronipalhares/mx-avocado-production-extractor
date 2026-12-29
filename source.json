@@ -1,0 +1,23 @@
+{
+  "name": "Mexico · Avocado production",
+  "hosts": [
+    "nube.agricultura.gob.mx"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "mx_avocado_production",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "MX_AVOCADO_PRODUCTION_ANNUAL.csv",
+          "MX_AVOCADO_PRODUCTION_ANNUAL_STATUS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
